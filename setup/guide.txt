@@ -1,0 +1,16 @@
+
+US CAUSES OF DEATH - SETUP GUIDE
+
+REQUIREMENTS:
+- Python 3.8 or higher
+- pip (comes with Python)
+
+
+INSTALL DEPENDENCIES
+Open a terminal or command prompt, navigate to the project
+folder, then run:
+    pip install pandas numpy matplotlib plotly ipywidgets seaborn
+
+
+RUN THE DASHBOARD
+    python src/main.py
